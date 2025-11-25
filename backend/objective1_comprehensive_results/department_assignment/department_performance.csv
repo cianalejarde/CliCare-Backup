@@ -1,0 +1,16 @@
+department,tp,fp,fn,tn,precision,recall,f1_score
+Anesthesia and Pain Management,3,0,0,62,100.0,100.0,100.0
+Dental,5,0,0,60,100.0,100.0,100.0
+Dermatology,4,0,0,61,100.0,100.0,100.0
+Dialysis,3,0,0,62,100.0,100.0,100.0
+ENT and Ophthalmology,5,0,0,60,100.0,100.0,100.0
+Endoscopy and Colonoscopy,3,0,0,62,100.0,100.0,100.0
+General Surgery,5,0,0,60,100.0,100.0,100.0
+Internal Medicine,8,0,0,57,100.0,100.0,100.0
+Obstetrics and Gynecology,6,0,0,59,100.0,100.0,100.0
+Outpatient Services,3,0,0,62,100.0,100.0,100.0
+Pathology,3,0,0,62,100.0,100.0,100.0
+Pediatrics,6,0,0,59,100.0,100.0,100.0
+Psychiatry,4,0,0,61,100.0,100.0,100.0
+Radiology,4,0,0,61,100.0,100.0,100.0
+Rehabilitation and Physical Therapy,3,0,0,62,100.0,100.0,100.0

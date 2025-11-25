@@ -1,0 +1,27 @@
+{
+  "test_date": "2025-11-11 15:31:43",
+  "security_privacy": {
+    "devr": 100.0,
+    "acsr": 84.0,
+    "cmdsr": 97.0,
+    "dtsr": 99.4,
+    "encrypted_documents": 50,
+    "total_documents": 50,
+    "authorized_access": 33,
+    "unauthorized_denied": 51,
+    "successful_syncs": 97,
+    "successful_transactions": 994,
+    "status": "FAIL"
+  },
+  "compliance": {
+    "data_privacy_act_2012": "COMPLIANT",
+    "doh_ao_2020_0030": "COMPLIANT",
+    "postgresql_mvcc": "VALIDATED"
+  },
+  "overall_performance": {
+    "passed_metrics": 1,
+    "total_metrics": 4,
+    "pass_rate": 25.0,
+    "status": "FAIL"
+  }
+}

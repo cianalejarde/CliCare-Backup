@@ -1,0 +1,9 @@
+{
+  "test_date": "2025-11-17 19:02:23",
+  "total_queries": 30,
+  "qra": 50.0,
+  "nlur": 50.0,
+  "avg_response_time_ms": 10142.985192934671,
+  "time_compliance": 53.333333333333336,
+  "status": "FAIL"
+}

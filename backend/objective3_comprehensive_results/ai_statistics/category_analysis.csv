@@ -1,0 +1,6 @@
+category,correct,processing_time_ms,accuracy_rate
+Demographic Trend,0.75,26188.233852386475,75.0
+Department Utilization,1.0,29316.7511622111,100.0
+Disease Pattern,1.0,25354.04748916626,100.0
+Invalid,0.3333333333333333,15641.802430152893,33.33333333333333
+Invalid Pattern,0.0,28199.06325340271,0.0

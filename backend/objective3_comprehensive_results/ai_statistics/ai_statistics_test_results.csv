@@ -1,0 +1,16 @@
+test_case,query,category,complexity,ground_truth,predicted,confusion_type,correct,processing_time_ms,ai_response
+1,How many total patients are registered?,Basic Statistics,Simple,Basic Statistics,Basic Statistics,TP,True,2544.0890789031982,"According to current data, total registered patients is 65."
+2,Show me today's outpatient count,Basic Statistics,Simple,Basic Statistics,Basic Statistics,TP,True,2289.9978160858154,"According to current data, outpatients today is 65."
+3,How many active consultants are online?,Basic Statistics,Simple,Basic Statistics,Basic Statistics,TP,True,2385.176658630371,"According to current data, active consultants online is 0."
+4,Show today's appointment statistics,Basic Statistics,Simple,Basic Statistics,Basic Statistics,TP,True,2230.499744415283,"According to current data, Appointments Today is 0."
+5,What is the total patient count?,Basic Statistics,Simple,Basic Statistics,Basic Statistics,TP,True,2953.91845703125,"According to current data, Total Registered Patients is 65."
+6,Compare active vs total consultants,Basic Statistics,Medium,Basic Statistics,Basic Statistics,TP,True,10433.865547180176,"Current statistics show Active Consultants Online is 0. However, detailed information about total consultants is not available."
+7,Show me fever cases in the last month,Disease Pattern,Medium,Disease Pattern,Disease Pattern,TP,True,2400.386333465576,"Current statistics show Total Registered Patients is 65, Outpatients Today is 65, Active Consultants Online is 0, and Appointments Today is 0. However, detailed information about fever cases in the la"
+8,What are the most common respiratory symptoms?,Disease Pattern,Medium,Disease Pattern,No Data Available,FN,False,2507.3611736297607,"Current statistics show 65 total registered patients, 65 outpatients today, 0 active consultants online, and 0 appointments today. However, detailed information about common respiratory symptoms is no"
+9,Patient age distribution analysis,Demographic Trend,Medium,Demographic Trend,No Data Available,FN,False,2745.939254760742,"Current statistics show 65 total registered patients, 65 outpatients today, 0 active consultants online, and 0 appointments today. However, detailed information about patient age distribution is not a"
+10,Which department has the most patients?,Department Utilization,Simple,Department Utilization,Failed,Skipped,False,1405.1194190979004,
+11,Random noise in patient data,Invalid Pattern,Medium,No Pattern,Invalid,TN,True,6098.273277282715,"This query is unclear. Please ask about: patient count, outpatient count, consultant count, or appointment count."
+12,Gibberish query without context,Invalid,Simple,Invalid,Failed,Skipped,False,321.5465545654297,
+13,Nonsensical health metric request,Invalid,Simple,Invalid,Failed,Skipped,False,725.2037525177002,
+14,Meaningless query,Invalid,Simple,Invalid,Failed,Skipped,False,331.9964408874512,
+15,Incoherent data request,Invalid,Simple,Invalid,Failed,Skipped,False,333.162784576416,

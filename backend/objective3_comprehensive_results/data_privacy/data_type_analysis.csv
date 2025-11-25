@@ -1,0 +1,11 @@
+Data_Type,Successful_Collections,Total_Attempts,Success_Rate
+billing_records,96,100,96.0
+consultation_notes,97,100,97.0
+department_assignments,98,100,98.0
+lab_request_data,100,100,100.0
+patient_registration_data,97,100,97.0
+prescription_information,98,100,98.0
+queue_timestamps,99,100,99.0
+staff_activity_logs,98,100,98.0
+symptom_records,98,100,98.0
+visit_information,97,100,97.0

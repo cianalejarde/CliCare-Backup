@@ -1,0 +1,52 @@
+filename,id_type,condition,expected_name,notes
+drivers_license_10_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_11_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_12_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_13_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_14_clear.jpg,DriversLicense,Clear,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_15_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_16_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_17_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_1_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_2_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_3_blur.jpg,DriversLicense,Blurry,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_4_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_5_blur.jpg,DriversLicense,Blurry,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_6_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_7_tilt.jpg,DriversLicense,Tilted,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_8_clear.jpg,DriversLicense,Clear,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+drivers_license_9.jpg,DriversLicense,Clear,ROSS JOHN ESTACIO MENDOZA,Driver License variation
+philhealth_101_tilt.jpg,PhilHealth,Tilted,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_102_clear.jpg,PhilHealth,Clear,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_103_tilt.jpg,PhilHealth,Tilted,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_104_tilt.jpg,PhilHealth,Tilted,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_105_tilt.jpg,PhilHealth,Tilted,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_106_blur.jpg,PhilHealth,Blurry,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_107_blur.jpg,PhilHealth,Blurry,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_108_blur.jpg,PhilHealth,Blurry,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_109_tilt.jpg,PhilHealth,Tilted,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_110_tilt.jpg,PhilHealth,Tilted,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_111_tilt.jpg,PhilHealth,Tilted,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_112_tilt.jpg,PhilHealth,Tilted,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_113_tilt.jpg,PhilHealth,Tilted,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_114_blur.jpg,PhilHealth,Blurry,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_115_clear.jpg,PhilHealth,Clear,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_116_clear.jpg,PhilHealth,Clear,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_117_tilt.jpg,PhilHealth,Tilted,ROSS JOHN ESTACIO MENDOZA,PhilHealth Person 1 variation
+philhealth_201_tilt.jpg,PhilHealth,Tilted,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_202_blur.jpg,PhilHealth,Blurry,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_203_blur.jpg,PhilHealth,Blurry,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_204_blur.jpg,PhilHealth,Blurry,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_205_tilt.jpg,PhilHealth,Tilted,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_206_clear.jpg,PhilHealth,Clear,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_207_tilt.jpg,PhilHealth,Tilted,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_208_tilt.jpg,PhilHealth,Tilted,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_209_tilt.jpg,PhilHealth,Tilted,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_210_tilt.jpg,PhilHealth,Tilted,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_211_blur.jpg,PhilHealth,Blurry,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_212_clear.jpg,PhilHealth,Clear,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_213_blur.jpg,PhilHealth,Blurry,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_214_tilt.jpg,PhilHealth,Tilted,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_215_tilt.jpg,PhilHealth,Tilted,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_216_blur.jpg,PhilHealth,Blurry,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation
+philhealth_217_tilt.jpg,PhilHealth,Tilted,VIRGIL DELA CRUZ BARCELON,PhilHealth Person 2 variation

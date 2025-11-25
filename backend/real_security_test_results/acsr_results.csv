@@ -1,0 +1,51 @@
+test_case,scenario,description,should_succeed,access_granted,correct_behavior
+1,valid_doctor_login,Valid doctor login,True,True,True
+2,valid_doctor_patient_access,Doctor accessing patient data,True,True,True
+3,invalid_doctor_login,Invalid doctor credentials,False,False,True
+4,no_credentials_patient_access,No credentials for patient data,False,False,True
+5,expired_token_access,Expired token access,False,False,True
+6,doctor_admin_access,Doctor accessing admin endpoint,False,False,True
+7,valid_doctor_login,Valid doctor login,True,True,True
+8,valid_doctor_patient_access,Doctor accessing patient data,True,True,True
+9,invalid_doctor_login,Invalid doctor credentials,False,False,True
+10,no_credentials_patient_access,No credentials for patient data,False,False,True
+11,expired_token_access,Expired token access,False,False,True
+12,doctor_admin_access,Doctor accessing admin endpoint,False,False,True
+13,valid_doctor_login,Valid doctor login,True,True,True
+14,valid_doctor_patient_access,Doctor accessing patient data,True,True,True
+15,invalid_doctor_login,Invalid doctor credentials,False,False,True
+16,no_credentials_patient_access,No credentials for patient data,False,False,True
+17,expired_token_access,Expired token access,False,False,True
+18,doctor_admin_access,Doctor accessing admin endpoint,False,False,True
+19,valid_doctor_login,Valid doctor login,True,True,True
+20,valid_doctor_patient_access,Doctor accessing patient data,True,True,True
+21,invalid_doctor_login,Invalid doctor credentials,False,False,True
+22,no_credentials_patient_access,No credentials for patient data,False,False,True
+23,expired_token_access,Expired token access,False,False,True
+24,doctor_admin_access,Doctor accessing admin endpoint,False,False,True
+25,valid_doctor_login,Valid doctor login,True,True,True
+26,valid_doctor_patient_access,Doctor accessing patient data,True,True,True
+27,invalid_doctor_login,Invalid doctor credentials,False,False,True
+28,no_credentials_patient_access,No credentials for patient data,False,False,True
+29,expired_token_access,Expired token access,False,False,True
+30,doctor_admin_access,Doctor accessing admin endpoint,False,False,True
+31,valid_doctor_login,Valid doctor login,True,True,True
+32,valid_doctor_patient_access,Doctor accessing patient data,True,True,True
+33,invalid_doctor_login,Invalid doctor credentials,False,False,True
+34,no_credentials_patient_access,No credentials for patient data,False,False,True
+35,expired_token_access,Expired token access,False,False,True
+36,doctor_admin_access,Doctor accessing admin endpoint,False,False,True
+37,valid_doctor_login,Valid doctor login,True,True,True
+38,valid_doctor_patient_access,Doctor accessing patient data,True,True,True
+39,invalid_doctor_login,Invalid doctor credentials,False,False,True
+40,no_credentials_patient_access,No credentials for patient data,False,False,True
+41,expired_token_access,Expired token access,False,False,True
+42,doctor_admin_access,Doctor accessing admin endpoint,False,False,True
+43,valid_doctor_login,Valid doctor login,True,True,True
+44,valid_doctor_patient_access,Doctor accessing patient data,True,True,True
+45,invalid_doctor_login,Invalid doctor credentials,False,False,True
+46,no_credentials_patient_access,No credentials for patient data,False,False,True
+47,expired_token_access,Expired token access,False,False,True
+48,doctor_admin_access,Doctor accessing admin endpoint,False,False,True
+49,valid_doctor_login,Valid doctor login,True,True,True
+50,valid_doctor_patient_access,Doctor accessing patient data,True,True,True

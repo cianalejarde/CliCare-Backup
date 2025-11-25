@@ -1,0 +1,5 @@
+Metric,Formula,Target (%),Result (%),Interpretation
+AI Statistical Analysis Accuracy,(TP + TN) / (TP + TN + FP + FN) × 100,≥80,71.67,FAIL
+AI Precision Rate,TP / (TP + FP) × 100,≥78,74.55,FAIL
+AI Recall Rate,TP / (TP + FN) × 100,≥80,93.18,PASS
+AI F1-Score,2 × (Precision × Recall) / (Precision + Recall),≥79,82.83,PASS

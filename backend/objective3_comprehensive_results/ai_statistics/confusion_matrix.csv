@@ -1,0 +1,5 @@
+Metric,Count,Description
+True Positives (TP),41,Accurate insights
+False Positives (FP),14,Incorrectly identified patterns
+False Negatives (FN),3,Missed trends
+True Negatives (TN),2,Accurately rejected invalid outputs

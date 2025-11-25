@@ -1,0 +1,4 @@
+file_format,upload_successful,format_compatible,end_to_end_ms,file_size_mb,total_tests,success_rate,compatibility_rate
+application/pdf,12,12,1152.0833333333333,0.09500885009765625,12,100.0,100.0
+application/vnd.openxmlformats-officedocument.wordprocessingml.document,0,17,549.5882352941177,0.6608657836914062,17,0.0,100.0
+image/png,21,21,1149.0,0.03033161163330078,21,100.0,100.0

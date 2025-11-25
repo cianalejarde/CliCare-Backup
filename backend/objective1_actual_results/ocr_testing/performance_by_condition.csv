@@ -1,0 +1,4 @@
+condition,Correct,Avg Char Accuracy,True Positives,Total Tests,Accuracy Rate (%)
+Blurry,3,32.19,3,12,25.0
+Clear,1,26.0,1,8,12.5
+Tilted,6,28.86,6,31,19.35

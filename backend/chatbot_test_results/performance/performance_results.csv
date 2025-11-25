@@ -1,0 +1,31 @@
+test_case,query,category,understood,helpful,relevant,response_quality,response_time_ms,under_5s
+1,How many patients visited today?,Basic Stats,False,False,True,Failed,3000.8599758148193,True
+2,Show me today's appointments,Appointments,True,True,True,Excellent,3433.854341506958,True
+3,How many doctors are online?,Staff Info,True,True,True,Excellent,4278.098344802856,True
+4,What is the busiest department?,Department,False,False,False,Failed,3787.2297763824463,True
+5,Show current queue status,Queue,True,True,True,Excellent,3174.3392944335938,True
+6,What is today's patient count?,Basic Stats,False,False,False,Failed,2749.5594024658203,True
+7,How many lab tests today?,Lab Stats,False,False,False,Failed,4081.1309814453125,True
+8,What is the average wait time?,Wait Time,False,False,False,Failed,2323.316812515259,True
+9,Show me active consultations,Consultations,False,False,False,Failed,1759.2957019805908,True
+10,Emergency department statistics,Department,True,True,False,Good,20312.474012374878,False
+11,Show me fever trends this week,Health Trends,True,True,True,Excellent,26567.442417144775,False
+12,What are the top 5 diagnoses?,Diagnosis,True,True,False,Good,18027.381658554077,False
+13,Show patient demographics,Demographics,True,True,True,Excellent,15702.76403427124,False
+14,Which symptoms are most common?,Symptoms,False,False,False,Failed,1901.0727405548096,True
+15,Monthly appointment patterns,Trends,False,False,False,Failed,11266.252994537354,False
+16,Show me surgical cases,Surgery,False,False,False,Failed,5918.157577514648,False
+17,Pediatric patient trends,Pediatrics,True,True,True,Excellent,15158.80799293518,False
+18,Department utilization rates,Utilization,False,False,False,Failed,4186.611890792847,True
+19,Show me lab test results summary,Lab Analysis,True,True,True,Excellent,27368.030786514282,False
+20,Maternity ward statistics,Maternity,True,True,True,Excellent,20840.15130996704,False
+21,Compare pediatric vs adult patients,Comparison,False,False,False,Failed,3136.707544326782,True
+22,Analyze patient flow patterns by hour,Flow Analysis,False,False,False,Failed,4588.446140289307,True
+23,What departments need more resources?,Resource Analysis,False,False,False,Failed,1947.279691696167,True
+24,Compare this month to last month,Temporal Comparison,True,True,False,Good,27078.031063079834,False
+25,Identify bottlenecks in patient processing,Process Analysis,True,True,True,Excellent,5765.099763870239,False
+26,Generate monthly performance report,Reporting,False,False,False,Failed,1296.595573425293,True
+27,Analyze seasonal health patterns,Seasonal Analysis,True,True,True,Excellent,30054.487466812134,False
+28,Cross-reference symptoms with age groups,Correlation,False,False,False,Failed,3200.0842094421387,True
+29,Predict tomorrow's patient volume,Prediction,True,True,True,Excellent,15040.22479057312,False
+30,Optimize department scheduling,Optimization,True,True,True,Excellent,16345.767498016357,False

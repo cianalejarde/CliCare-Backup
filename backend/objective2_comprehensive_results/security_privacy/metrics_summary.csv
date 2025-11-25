@@ -1,0 +1,5 @@
+Metric,Formula,Target (%),Result (%),Interpretation
+Data Encryption Validation Rate (DEVR),(Properly Encrypted Documents / Total Documents) × 100,100,100.00,PASS
+Access Control Security Rate (ACSR),(Authorized Granted + Unauthorized Denied) / Total Attempts × 100,≥99,84.00,FAIL
+Cross-Module Data Synchronization Rate (CMDSR),(Successful Data Syncs / Total Sync Attempts) × 100,≥98,97.00,FAIL
+Database Transaction Success Rate (DTSR),(Successful DB Operations / Total DB Operations) × 100,≥99.5,99.40,FAIL

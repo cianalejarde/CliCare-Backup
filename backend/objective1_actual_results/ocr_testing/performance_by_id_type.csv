@@ -1,0 +1,3 @@
+id_type,Correct,Avg Char Accuracy,True Positives,Total Tests,Accuracy Rate (%)
+DriversLicense,0,10.57,0,17,0.0
+PhilHealth,10,38.5,10,34,29.41

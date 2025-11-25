@@ -1,0 +1,6 @@
+Metric,Formula,Target,Result,Status
+Web Pre-Registration Success Rate (WPRSR),(Successful Registrations / Total Attempts) × 100,≥95%,100.00%,PASS
+Kiosk Registration Completion Rate (HKRCR),(Completed Sessions / Total Sessions) × 100,≥90%,100.00%,PASS
+QR Code Verification Accuracy (QRCVA),(Successful Scans / Total Scans) × 100,≥98%,44.00%,FAIL
+Navigation Map Generation Success Rate (NMGSR),(Generated Maps / Map Requests) × 100,≥98%,0.00%,FAIL
+Data Synchronization Accuracy (DSA),(Synced Records / Total Records) × 100,≥99%,99.50%,PASS

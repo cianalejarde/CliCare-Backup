@@ -1,0 +1,40 @@
+{
+  "test_date": "2025-11-11 17:57:26",
+  "system": "CliCare Hospital Management System",
+  "compliance_framework": {
+    "republic_act_10173": "Data Privacy Act of 2012",
+    "doh_ao_2020_0030": "DOH Administrative Order No. 2020-0030"
+  },
+  "security_metrics": {
+    "devr": {
+      "value": 100.0,
+      "target": 100.0,
+      "status": "PASS",
+      "description": "Data Encryption Validation Rate"
+    },
+    "acsr": {
+      "value": 100.0,
+      "target": 99.0,
+      "status": "PASS",
+      "description": "Access Control Security Rate"
+    },
+    "cmdsr": {
+      "value": 100.0,
+      "target": 98.0,
+      "status": "PASS",
+      "description": "Cross-Module Data Synchronization Rate"
+    },
+    "dtsr": {
+      "value": 100.0,
+      "target": 99.5,
+      "status": "PASS",
+      "description": "Database Transaction Success Rate"
+    }
+  },
+  "overall_compliance": {
+    "metrics_passed": 4,
+    "total_metrics": 4,
+    "compliance_rate": 100.0,
+    "status": "COMPLIANT"
+  }
+}

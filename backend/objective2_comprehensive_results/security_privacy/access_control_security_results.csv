@@ -1,0 +1,101 @@
+test_case,scenario,description,should_succeed,access_granted,correct_behavior,status_code
+1,valid_doctor,Doctor accessing patient records,True,True,True,200
+2,invalid_credentials,Invalid credentials,False,False,True,404
+3,expired_token,Expired authentication token,False,False,True,403
+4,no_credentials,No authentication provided,False,False,True,401
+5,valid_doctor_2,Another doctor accessing data,True,True,True,200
+6,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+7,valid_doctor,Doctor accessing patient records,True,True,True,200
+8,invalid_credentials,Invalid credentials,False,False,True,404
+9,expired_token,Expired authentication token,False,False,True,403
+10,no_credentials,No authentication provided,False,False,True,401
+11,valid_doctor_2,Another doctor accessing data,True,True,True,200
+12,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+13,valid_doctor,Doctor accessing patient records,True,True,True,200
+14,invalid_credentials,Invalid credentials,False,False,True,404
+15,expired_token,Expired authentication token,False,False,True,403
+16,no_credentials,No authentication provided,False,False,True,401
+17,valid_doctor_2,Another doctor accessing data,True,True,True,200
+18,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+19,valid_doctor,Doctor accessing patient records,True,True,True,200
+20,invalid_credentials,Invalid credentials,False,False,True,404
+21,expired_token,Expired authentication token,False,False,True,403
+22,no_credentials,No authentication provided,False,False,True,401
+23,valid_doctor_2,Another doctor accessing data,True,True,True,200
+24,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+25,valid_doctor,Doctor accessing patient records,True,True,True,200
+26,invalid_credentials,Invalid credentials,False,False,True,404
+27,expired_token,Expired authentication token,False,False,True,403
+28,no_credentials,No authentication provided,False,False,True,401
+29,valid_doctor_2,Another doctor accessing data,True,True,True,200
+30,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+31,valid_doctor,Doctor accessing patient records,True,True,True,200
+32,invalid_credentials,Invalid credentials,False,False,True,429
+33,expired_token,Expired authentication token,False,False,True,403
+34,no_credentials,No authentication provided,False,False,True,401
+35,valid_doctor_2,Another doctor accessing data,True,True,True,200
+36,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+37,valid_doctor,Doctor accessing patient records,True,True,True,200
+38,invalid_credentials,Invalid credentials,False,False,True,429
+39,expired_token,Expired authentication token,False,False,True,403
+40,no_credentials,No authentication provided,False,False,True,401
+41,valid_doctor_2,Another doctor accessing data,True,True,True,200
+42,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+43,valid_doctor,Doctor accessing patient records,True,True,True,200
+44,invalid_credentials,Invalid credentials,False,False,True,429
+45,expired_token,Expired authentication token,False,False,True,403
+46,no_credentials,No authentication provided,False,False,True,401
+47,valid_doctor_2,Another doctor accessing data,True,True,True,200
+48,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+49,valid_doctor,Doctor accessing patient records,True,True,True,200
+50,invalid_credentials,Invalid credentials,False,False,True,429
+51,expired_token,Expired authentication token,False,False,True,403
+52,no_credentials,No authentication provided,False,False,True,401
+53,valid_doctor_2,Another doctor accessing data,True,True,True,200
+54,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+55,valid_doctor,Doctor accessing patient records,True,True,True,200
+56,invalid_credentials,Invalid credentials,False,False,True,429
+57,expired_token,Expired authentication token,False,False,True,403
+58,no_credentials,No authentication provided,False,False,True,401
+59,valid_doctor_2,Another doctor accessing data,True,True,True,200
+60,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+61,valid_doctor,Doctor accessing patient records,True,True,True,200
+62,invalid_credentials,Invalid credentials,False,False,True,429
+63,expired_token,Expired authentication token,False,False,True,403
+64,no_credentials,No authentication provided,False,False,True,401
+65,valid_doctor_2,Another doctor accessing data,True,True,True,200
+66,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+67,valid_doctor,Doctor accessing patient records,True,True,True,200
+68,invalid_credentials,Invalid credentials,False,False,True,429
+69,expired_token,Expired authentication token,False,False,True,403
+70,no_credentials,No authentication provided,False,False,True,401
+71,valid_doctor_2,Another doctor accessing data,True,True,True,200
+72,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+73,valid_doctor,Doctor accessing patient records,True,True,True,200
+74,invalid_credentials,Invalid credentials,False,False,True,429
+75,expired_token,Expired authentication token,False,False,True,403
+76,no_credentials,No authentication provided,False,False,True,401
+77,valid_doctor_2,Another doctor accessing data,True,True,True,200
+78,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+79,valid_doctor,Doctor accessing patient records,True,True,True,200
+80,invalid_credentials,Invalid credentials,False,False,True,429
+81,expired_token,Expired authentication token,False,False,True,403
+82,no_credentials,No authentication provided,False,False,True,401
+83,valid_doctor_2,Another doctor accessing data,True,True,True,200
+84,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+85,valid_doctor,Doctor accessing patient records,True,True,True,200
+86,invalid_credentials,Invalid credentials,False,False,True,429
+87,expired_token,Expired authentication token,False,False,True,403
+88,no_credentials,No authentication provided,False,False,True,401
+89,valid_doctor_2,Another doctor accessing data,True,True,True,200
+90,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+91,valid_doctor,Doctor accessing patient records,True,True,True,200
+92,invalid_credentials,Invalid credentials,False,False,True,429
+93,expired_token,Expired authentication token,False,False,True,403
+94,no_credentials,No authentication provided,False,False,True,401
+95,valid_doctor_2,Another doctor accessing data,True,True,True,200
+96,unauthorized_endpoint,Accessing admin-only endpoint,False,True,False,200
+97,valid_doctor,Doctor accessing patient records,True,True,True,200
+98,invalid_credentials,Invalid credentials,False,False,True,429
+99,expired_token,Expired authentication token,False,False,True,403
+100,no_credentials,No authentication provided,False,False,True,401

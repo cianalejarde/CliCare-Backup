@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CliCare — Patient Guidance Packet</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.75in;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    html, body {
+      height: 100%;
+      font-family: 'Times New Roman', Times, serif;
+      background: #f5f5f5;
+      color: #000;
+      font-size: 11pt;
+      line-height: 1.4;
+    }
+    
+    .page-container {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    
+    .document {
+      width: 8.5in;
+      min-height: 11in;
+      background: white;
+      padding: 0.75in;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      position: relative;
+    }
+    
+    /* Header */
+    .header {
+      padding-bottom: 12pt;
+      margin-bottom: 16pt;
+      display: flex;
+      align-items: center;
+      gap: 16pt;
+    }
+    
+    .logo-container {
+      width: 70pt;
+      height: 70pt;
+      flex-shrink: 0;
+    }
+    
+    .logo-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    
+    .header-text {
+      flex: 1;
+    }
+    
+    .hospital-name {
+      font-size: 16pt;
+      font-weight: bold;
+      letter-spacing: 0.5pt;
+      margin-bottom: 4pt;
+    }
+    
+    .document-title {
+      font-size: 11pt;
+      font-weight: bold;
+      margin-bottom: 2pt;
+    }
+    
+    .document-date {
+      font-size: 9pt;
+      color: #333;
+    }
+    
+    .doc-number {
+      text-align: right;
+      font-size: 9pt;
+    }
+    
+    .doc-number-label {
+      color: #666;
+    }
+    
+    .doc-number-value {
+      font-weight: bold;
+      font-size: 10pt;
+      letter-spacing: 0.5pt;
+    }
+    
+    /* Patient ID Box */
+    .patient-id-box {
+      border: 2pt solid #000;
+      padding: 10pt;
+      margin-bottom: 14pt;
+      text-align: center;
+      background: #f9f9f9;
+    }
+    
+    .patient-id-label {
+      font-size: 9pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1pt;
+      margin-bottom: 4pt;
+    }
+    
+    .patient-id-value {
+      font-size: 14pt;
+      font-weight: bold;
+      letter-spacing: 2pt;
+      font-family: 'Courier New', monospace;
+    }
+    
+    /* Section Headers */
+    .section {
+      margin-bottom: 14pt;
+    }
+    
+    .section-header {
+      font-size: 11pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1pt;
+      border-bottom: 1.5pt solid #000;
+      padding-bottom: 3pt;
+      margin-bottom: 8pt;
+    }
+    
+    /* Two Column Layout */
+    .two-col {
+      display: flex;
+      gap: 20pt;
+      margin-bottom: 8pt;
+    }
+    
+    .col {
+      flex: 1;
+    }
+    
+    .field {
+      margin-bottom: 8pt;
+    }
+    
+    .field-label {
+      font-weight: bold;
+      font-size: 9pt;
+      text-transform: uppercase;
+      letter-spacing: 0.3pt;
+      margin-bottom: 2pt;
+    }
+    
+    .field-value {
+      font-size: 11pt;
+      padding-left: 8pt;
+    }
+    
+    /* Queue Information */
+    .queue-info {
+      display: flex;
+      gap: 24pt;
+      padding: 10pt 0;
+      border-top: 1pt solid #ccc;
+      border-bottom: 1pt solid #ccc;
+      margin-bottom: 14pt;
+    }
+    
+    .queue-item {
+      flex: 1;
+      text-align: center;
+    }
+    
+    .queue-label {
+      font-size: 8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.5pt;
+      font-weight: bold;
+      margin-bottom: 4pt;
+    }
+    
+    .queue-value {
+      font-size: 11pt;
+      font-weight: bold;
+    }
+    
+    .queue-number {
+      font-size: 16pt;
+    }
+    
+    .color-badge {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 3pt 10pt;
+      font-size: 10pt;
+      font-weight: bold;
+      margin-left: 6pt;
+      border-radius: 2pt;
+    }
+    
+    /* Medical Alert Box */
+    .alert-box {
+      border: 3pt solid #000;
+      padding: 10pt;
+      margin: 12pt 0;
+      background: #fff;
+    }
+    
+    .alert-header {
+      text-align: center;
+      font-size: 10pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1.5pt;
+      margin-bottom: 8pt;
+      border-bottom: 1pt solid #000;
+      padding-bottom: 4pt;
+    }
+    
+    .alert-content {
+      font-size: 10pt;
+      line-height: 1.5;
+    }
+    
+    .alert-item {
+      margin-bottom: 6pt;
+    }
+    
+    .alert-item strong {
+      text-transform: uppercase;
+      letter-spacing: 0.3pt;
+    }
+    
+    /* Symptoms */
+    .symptoms-list {
+      padding-left: 8pt;
+      line-height: 1.8;
+    }
+    
+    /* Navigation Instructions */
+    .nav-steps {
+      padding-left: 8pt;
+    }
+    
+    .nav-step {
+      margin-bottom: 8pt;
+      display: flex;
+      gap: 12pt;
+    }
+    
+    .step-number {
+      font-weight: bold;
+      font-size: 11pt;
+      min-width: 20pt;
+    }
+    
+    .step-content {
+      flex: 1;
+    }
+    
+    .step-location {
+      font-weight: bold;
+      font-style: italic;
+    }
+    
+    .step-details {
+      font-size: 9pt;
+      color: #333;
+      margin-top: 2pt;
+    }
+    
+    /* Emergency Box */
+    .emergency-box {
+      border: 1pt solid #000;
+      padding: 6pt;
+      text-align: center;
+      background: #f9f9f9;
+      margin: 10pt 0;
+      font-size: 9pt;
+    }
+    
+    .emergency-box strong {
+      font-size: 9pt;
+      text-transform: uppercase;
+      letter-spacing: 0.5pt;
+    }
+    
+    /* Footer */
+    .footer {
+      margin-top: 16pt;
+      padding-top: 8pt;
+      font-size: 8pt;
+      text-align: center;
+      color: #666;
+    }
+    
+    @media print {
+      body {
+        background: white;
+      }
+      
+      .page-container {
+        padding: 0;
+        display: block;
+      }
+      
+      .document {
+        box-shadow: none;
+        margin: 0;
+        padding: 0.75in;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+    <div class="document">
+      
+      <!-- Header -->
+      <div class="header">
+        <div class="logo-container">
+          <img src="logo.png" alt="CliCare Hospital Logo" onerror="this.style.display='none'" />
+        </div>
+        <div class="header-text">
+          <div class="hospital-name">CLICARE HOSPITAL</div>
+          <div class="document-title">Patient Guidance Packet</div>
+          <div class="document-date">Issued: January 15, 2024 at 10:30 AM</div>
+        </div>
+        <div class="doc-number">
+          <div class="doc-number-label">Document No.</div>
+          <div class="doc-number-value">DOC123456789</div>
+        </div>
+      </div>
+      
+      <!-- Patient Information & Queue Info -->
+      <div class="section">
+        <div class="section-header">Patient Information</div>
+        <div class="two-col">
+          <div class="col">
+            <div class="field">
+              <div class="field-label">Patient ID</div>
+              <div class="field-value" style="font-weight: bold; font-size: 14pt; letter-spacing: 1pt;">PAT-2024-001234</div>
+            </div>
+            <div class="field">
+              <div class="field-label">Full Name</div>
+              <div class="field-value">Juan Dela Cruz</div>
+            </div>
+            <div class="field">
+              <div class="field-label">Age / Gender</div>
+              <div class="field-value">35 years old / Male</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="field">
+              <div class="field-label">Department</div>
+              <div class="field-value">Internal Medicine</div>
+            </div>
+            <div class="field">
+              <div class="field-label">Queue Number</div>
+              <div class="field-value">
+                <span style="font-weight: bold;">42</span>
+                <span class="color-badge">BLUE</span>
+              </div>
+            </div>
+            <div class="field">
+              <div class="field-label">Estimated Wait</div>
+              <div class="field-value">15-30 minutes</div>
+            </div>
+          </div>
+        </div>
+        <div class="two-col" style="margin-top: 8pt;">
+          <div class="col">
+            <div class="field">
+              <div class="field-label">Contact Number</div>
+              <div class="field-value">0917-123-4567</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="field">
+              <div class="field-label">Email Address</div>
+              <div class="field-value">juan.delacruz@email.com</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Medical Information -->
+      <div class="section">
+        <div class="section-header">Medical Information</div>
+        <div class="field">
+          <div class="field-label">Reported Symptoms</div>
+          <div class="field-value symptoms-list">
+            Fever, Cough, Headache, Fatigue
+          </div>
+        </div>
+        <div class="two-col">
+          <div class="col">
+            <div class="field">
+              <div class="field-label">Duration</div>
+              <div class="field-value">1 week</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="field">
+              <div class="field-label">Severity</div>
+              <div class="field-value">Moderate</div>
+            </div>
+          </div>
+        </div>
+        <div class="two-col" style="margin-top: 8pt;">
+          <div class="col">
+            <div class="field">
+              <div class="field-label">⚠ Known Allergies</div>
+              <div class="field-value" style="font-weight: bold;">Penicillin</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="field">
+              <div class="field-label">Current Medications</div>
+              <div class="field-value">Paracetamol 500mg</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Floor Plan -->
+      <div class="section">
+        <div class="section-header">Department Location Map</div>
+        <div style="text-align: center; margin-bottom: 10pt;">
+          <img src="floor-plan.png" alt="Hospital Floor Plan" style="max-width: 100%; height: auto; border: 1pt solid #000;" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <div style="display: none; border: 1pt dashed #999; padding: 30pt; background: #fafafa; font-size: 9pt; color: #666;">
+            [Floor Plan Map Image]<br>
+            Please refer to the physical map at reception if image is not visible
+          </div>
+        </div>
+        <div style="font-size: 9pt; text-align: center; color: #333; font-style: italic;">
+          Internal Medicine Department — 2nd Floor, Rooms 201-205
+        </div>
+      </div>
+      
+      <!-- Navigation Instructions -->
+      <div class="section">
+        <div class="section-header">Navigation Instructions</div>
+        <div class="nav-steps">
+          <div class="nav-step">
+            <div class="step-number">1.</div>
+            <div class="step-content">
+              <div class="step-location">Reception Desk</div>
+              <div>Present this document for initial registration</div>
+              <div class="step-details">Ground Floor — Counter A</div>
+            </div>
+          </div>
+          <div class="nav-step">
+            <div class="step-number">2.</div>
+            <div class="step-content">
+              <div class="step-location">Vital Signs Station</div>
+              <div>Basic health measurements and preliminary assessment</div>
+              <div class="step-details">Ground Floor — Station B</div>
+            </div>
+          </div>
+          <div class="nav-step">
+            <div class="step-number">3.</div>
+            <div class="step-content">
+              <div class="step-location">Internal Medicine Department</div>
+              <div>Wait for your queue number to be called</div>
+              <div class="step-details">2nd Floor — Rooms 201-205</div>
+            </div>
+          </div>
+          <div class="nav-step">
+            <div class="step-number">4.</div>
+            <div class="step-content">
+              <div class="step-location">Consultation Room</div>
+              <div>Medical consultation with physician as directed by nursing staff</div>
+              <div class="step-details">2nd Floor — Room assignment upon arrival</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Emergency Notice -->
+      <div class="emergency-box">
+        <strong>⚠ Emergency Notice</strong><br>
+        In case of medical emergency, proceed immediately to the Emergency Department<br>
+        <em>Ground Floor, East Wing</em>
+      </div>
+      
+      <!-- Footer -->
+      <div class="footer">
+        CliCare - Medical Center & Healthcare Institution<br>
+        Reference: DOC123456789 | Please retain this document for your visit
+      </div>
+      
+    </div>
+  </div>
+</body>
+</html>

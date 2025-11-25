@@ -1,0 +1,17 @@
+{
+  "test_date": "2025-11-14 01:09:01",
+  "healthcare_interface": {
+    "lrgsr": 100.0,
+    "phra": 100.0,
+    "avg_processing_time": 400.6066131591797,
+    "avg_retrieval_time": 553.6404705047607,
+    "access_time_compliance": 100.0,
+    "status": "PASS"
+  },
+  "overall_performance": {
+    "passed_metrics": 4,
+    "total_metrics": 4,
+    "pass_rate": 100.0,
+    "status": "PASS"
+  }
+}

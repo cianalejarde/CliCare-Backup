@@ -1,0 +1,5 @@
+Metric,Formula,Target (%),Result (%),Interpretation,Target (seconds),Result (seconds)
+Patient Anonymization Validation Rate (PAVR),(Properly Anonymized Records / Total Records) × 100,100,0.00,FAIL,,
+Data Collection Completeness Rate (DCCR),(Collected Data Points / Expected Data Points) × 100,≥98,97.80,FAIL,,
+Daily Report Generation Success Rate (DRGSR),(Successfully Generated Reports / Scheduled Attempts) × 100,≥99,100.00,PASS,,
+Data Aggregation Processing Time,Mean processing time for report generation,,,PASS,≤300,177.89

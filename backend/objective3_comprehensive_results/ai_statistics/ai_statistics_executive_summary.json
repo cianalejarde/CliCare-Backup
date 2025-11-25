@@ -1,0 +1,21 @@
+{
+  "test_date": "2025-11-17 17:55:45",
+  "ai_statistics": {
+    "accuracy": 80.0,
+    "precision": 100.0,
+    "recall": 77.77777777777779,
+    "f1_score": 87.50000000000001,
+    "tp": 7,
+    "fp": 0,
+    "fn": 2,
+    "tn": 1,
+    "total_scenarios": 10,
+    "status": "FAIL"
+  },
+  "overall_performance": {
+    "passed_metrics": 3,
+    "total_metrics": 4,
+    "pass_rate": 75.0,
+    "status": "FAIL"
+  }
+}

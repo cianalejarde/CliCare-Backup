@@ -1,0 +1,66 @@
+test_case,symptoms,age,category,expected_department,predicted_department,correct,patient_id
+1,Fever,25,General Medicine,Internal Medicine,Internal Medicine,True,PAT125703357
+2,High Blood Pressure,45,Cardiovascular,Internal Medicine,Internal Medicine,True,PAT127955382
+3,Diabetes,50,Endocrine,Internal Medicine,Internal Medicine,True,PAT129642116
+4,Chest Pain,40,Cardiovascular,Internal Medicine,Internal Medicine,True,PAT131597799
+5,Headache,30,Neurological,Internal Medicine,Internal Medicine,True,PAT133658332
+6,Annual Check-up,35,Routine Care,Internal Medicine,Internal Medicine,True,PAT136441826
+7,Shortness of Breath,55,Respiratory,Internal Medicine,Internal Medicine,True,PAT138201180
+8,Stomach Pain,33,Gastrointestinal,Internal Medicine,Internal Medicine,True,PAT140063512
+9,Fever,5,Pediatric General,Pediatrics,Pediatrics,True,PAT141913034
+10,Cough,8,Pediatric Respiratory,Pediatrics,Pediatrics,True,PAT143567358
+11,Vaccination,2,Preventive Care,Pediatrics,Pediatrics,True,PAT145317896
+12,Ear Pain,6,Pediatric ENT,Pediatrics,Pediatrics,True,PAT147895294
+13,Rashes,4,Pediatric Dermatology,Pediatrics,Pediatrics,True,PAT149598722
+14,Vomiting,3,Pediatric GI,Pediatrics,Pediatrics,True,PAT151678316
+15,Irregular Menstruation,25,Gynecology,Obstetrics and Gynecology,Obstetrics and Gynecology,True,PAT153633029
+16,Pregnancy Check-up,28,Obstetrics,Obstetrics and Gynecology,Obstetrics and Gynecology,True,PAT155435649
+17,Prenatal Care,30,Obstetrics,Obstetrics and Gynecology,Obstetrics and Gynecology,True,PAT157387790
+18,Pelvic Pain,26,Gynecology,Obstetrics and Gynecology,Obstetrics and Gynecology,True,PAT159143355
+19,Family Planning,32,Reproductive Health,Obstetrics and Gynecology,Obstetrics and Gynecology,True,PAT161081609
+20,Postnatal Care,29,Obstetrics,Obstetrics and Gynecology,Obstetrics and Gynecology,True,PAT163109284
+21,Appendicitis,25,Emergency Surgery,General Surgery,General Surgery,True,PAT165511172
+22,Hernia,40,Elective Surgery,General Surgery,General Surgery,True,PAT167878695
+23,Gallstones,45,Hepatobiliary,General Surgery,General Surgery,True,PAT169628283
+24,Abscess,30,Infection,General Surgery,General Surgery,True,PAT171826037
+25,Wound Infection,35,Post-operative,General Surgery,General Surgery,True,PAT173941623
+26,Ear Pain,25,ENT,ENT and Ophthalmology,ENT and Ophthalmology,True,PAT175619760
+27,Hearing Loss,50,Audiology,ENT and Ophthalmology,ENT and Ophthalmology,True,PAT177618852
+28,Sinusitis,30,ENT,ENT and Ophthalmology,ENT and Ophthalmology,True,PAT179368539
+29,Vision Problems,35,Ophthalmology,ENT and Ophthalmology,ENT and Ophthalmology,True,PAT181053709
+30,Eye Redness,32,Ophthalmology,ENT and Ophthalmology,ENT and Ophthalmology,True,PAT182768930
+31,Depression,25,Mood Disorders,Psychiatry,Psychiatry,True,PAT184525743
+32,Anxiety,30,Anxiety Disorders,Psychiatry,Psychiatry,True,PAT186840520
+33,Sleep Problems,40,Sleep Disorders,Psychiatry,Psychiatry,True,PAT188696082
+34,Panic Attack,28,Anxiety Disorders,Psychiatry,Psychiatry,True,PAT190406493
+35,Skin Rash,25,Skin Conditions,Dermatology,Dermatology,True,PAT192100453
+36,Acne,18,Skin Conditions,Dermatology,Dermatology,True,PAT193993071
+37,Eczema,30,Chronic Skin,Dermatology,Dermatology,True,PAT195688092
+38,Fungal Infection,35,Skin Infections,Dermatology,Dermatology,True,PAT197689682
+39,Toothache,25,Dental Pain,Dental,Dental,True,PAT200988391
+40,Gum Bleeding,35,Periodontal,Dental,Dental,True,PAT202699738
+41,Tooth Decay,20,Restorative,Dental,Dental,True,PAT204472558
+42,Oral Infection,30,Oral Pathology,Dental,Dental,True,PAT206465757
+43,Tooth Extraction,40,Oral Surgery,Dental,Dental,True,PAT208318327
+44,X-ray,35,Imaging,Radiology,Radiology,True,PAT210093405
+45,CT Scan,40,Advanced Imaging,Radiology,Radiology,True,PAT211718475
+46,MRI,45,Advanced Imaging,Radiology,Radiology,True,PAT213990871
+47,Ultrasound,30,Imaging,Radiology,Radiology,True,PAT215744982
+48,Blood Test,30,Laboratory,Pathology,Pathology,True,PAT217547406
+49,Urine Test,25,Laboratory,Pathology,Pathology,True,PAT219234660
+50,Biopsy Request,45,Histopathology,Pathology,Pathology,True,PAT220932237
+51,Chronic Back Pain,45,Chronic Pain,Anesthesia and Pain Management,Anesthesia and Pain Management,True,PAT222675701
+52,Nerve Pain,50,Neuropathic Pain,Anesthesia and Pain Management,Anesthesia and Pain Management,True,PAT224368572
+53,Post-Surgical Pain,35,Acute Pain,Anesthesia and Pain Management,Anesthesia and Pain Management,True,PAT226133926
+54,Minor Wound,25,Minor Procedures,Outpatient Services,Outpatient Services,True,PAT228170760
+55,Injection,30,Procedures,Outpatient Services,Outpatient Services,True,PAT230599590
+56,Dressing Change,35,Wound Care,Outpatient Services,Outpatient Services,True,PAT232366364
+57,Stroke Recovery,55,Neurological Rehab,Rehabilitation and Physical Therapy,Rehabilitation and Physical Therapy,True,PAT234065483
+58,Fracture Rehabilitation,40,Orthopedic Rehab,Rehabilitation and Physical Therapy,Rehabilitation and Physical Therapy,True,PAT235695460
+59,Mobility Issues,60,Functional Rehab,Rehabilitation and Physical Therapy,Rehabilitation and Physical Therapy,True,PAT237434625
+60,Chronic Kidney Disease,50,Renal Care,Dialysis,Dialysis,True,PAT239356770
+61,Hemodialysis Follow-up,45,Dialysis Care,Dialysis,Dialysis,True,PAT242039762
+62,Abnormal Creatinine Levels,55,Renal Function,Dialysis,Dialysis,True,PAT244088773
+63,Chronic Abdominal Pain,40,GI Procedures,Endoscopy and Colonoscopy,Endoscopy and Colonoscopy,True,PAT246404564
+64,Black Stool,45,GI Bleeding,Endoscopy and Colonoscopy,Endoscopy and Colonoscopy,True,PAT248266055
+65,Vomiting Blood,50,Upper GI Bleeding,Endoscopy and Colonoscopy,Endoscopy and Colonoscopy,True,PAT250052751

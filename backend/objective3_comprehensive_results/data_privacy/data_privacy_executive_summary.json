@@ -1,0 +1,27 @@
+{
+  "test_date": "2025-11-11 22:55:58",
+  "data_privacy_analytics": {
+    "pavr": 0.0,
+    "dccr": 97.8,
+    "drgsr": 100.0,
+    "anonymized_records": 0,
+    "total_privacy_records": 100,
+    "collected_data_points": 978,
+    "expected_data_points": 1000,
+    "successful_reports": 30,
+    "scheduled_reports": 30,
+    "avg_processing_time": 177.88736306643082,
+    "status": "FAIL"
+  },
+  "compliance": {
+    "data_privacy_act_2012": "NON_COMPLIANT",
+    "doh_ao_2020_0030": "NON_COMPLIANT",
+    "zero_identifiable_data": "NOT_ACHIEVED"
+  },
+  "overall_performance": {
+    "passed_metrics": 2,
+    "total_metrics": 4,
+    "pass_rate": 50.0,
+    "status": "FAIL"
+  }
+}

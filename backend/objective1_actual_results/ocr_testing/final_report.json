@@ -1,0 +1,31 @@
+{
+  "test_date": "2025-11-25 17:52:52",
+  "test_type": "Actual Data Testing with Confusion Matrix",
+  "sample_size": 51,
+  "confusion_matrix": {
+    "true_positives": 10,
+    "false_positives": 39,
+    "false_negatives": 2,
+    "true_negatives": 0
+  },
+  "metrics": {
+    "accuracy": 19.607843137254903,
+    "precision": 20.408163265306122,
+    "recall": 83.33333333333334,
+    "f1_score": 32.78688524590164,
+    "character_recognition_rate": 29.192400206751316,
+    "field_extraction_success_rate": 96.07843137254902,
+    "avg_processing_time": 21.523131225623338
+  },
+  "targets": {
+    "accuracy": 92,
+    "crr": 90,
+    "fesr": 88
+  },
+  "overall_performance": {
+    "passed_metrics": 1,
+    "total_metrics": 3,
+    "pass_rate": 33.33333333333333,
+    "status": "FAIL"
+  }
+}

@@ -1,0 +1,501 @@
+test_case,report_type,properly_anonymized,identifiable_patterns,content_sample
+1,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+2,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+3,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+4,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+5,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+6,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+7,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+8,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+9,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+10,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+11,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+12,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+13,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+14,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+15,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+16,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+17,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+18,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+19,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+20,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+21,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+22,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+23,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+24,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+25,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+26,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+27,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+28,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+29,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+30,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+31,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+32,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+33,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+34,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+35,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+36,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+37,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+38,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+39,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+40,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+41,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+42,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+43,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+44,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+45,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+46,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+47,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+48,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+49,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+50,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+51,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+52,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+53,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+54,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+55,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+56,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+57,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+58,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+59,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+60,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+61,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+62,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+63,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+64,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+65,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+66,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+67,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+68,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+69,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+70,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+71,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+72,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+73,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+74,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+75,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+76,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+77,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+78,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+79,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+80,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+81,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+82,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+83,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+84,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+85,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+86,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+87,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+88,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+89,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+90,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+91,demographic_analysis,False,['Potential names found'],"
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+92,department_utilization,False,['Potential names found'],"
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."
+93,symptom_frequency_report,False,['Potential names found'],"
+            Report Type: symptom_frequency_report
+            Date: 2025-11-11
+            
+       ..."
+94,age_group_analysis,False,['Potential names found'],"
+            Report Type: age_group_analysis
+            Date: 2025-11-11
+            
+            S..."
+95,monthly_statistics,False,['Potential names found'],"
+            Report Type: monthly_statistics
+            Date: 2025-11-11
+            
+            S..."
+96,quarterly_trends,False,['Potential names found'],"
+            Report Type: quarterly_trends
+            Date: 2025-11-11
+            
+            Sta..."
+97,daily_patient_summary,False,['Potential names found'],"
+            Report Type: daily_patient_summary
+            Date: 2025-11-11
+            
+          ..."
+98,disease_pattern_report,False,['Potential names found'],"
+            Report Type: disease_pattern_report
+            Date: 2025-11-11
+            
+         ..."
+99,demographic_analysis,False,"['Potential names found', 'Email addresses found', 'Addresses found', 'ID numbers found']","
+            Report Type: demographic_analysis
+            Date: 2025-11-11
+            
+           ..."
+100,department_utilization,False,"['Potential names found', 'Email addresses found', 'Addresses found', 'ID numbers found']","
+            Report Type: department_utilization
+            Date: 2025-11-11
+            
+         ..."

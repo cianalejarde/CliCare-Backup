@@ -1,0 +1,16 @@
+{
+  "test_date": "2025-11-14 15:43:02",
+  "registration_system": {
+    "web_success": 100.0,
+    "kiosk_success": 100.0,
+    "qr_accuracy": 100.0,
+    "navigation_success": 100.0,
+    "status": "PASS"
+  },
+  "overall_performance": {
+    "passed_metrics": 4,
+    "total_metrics": 4,
+    "pass_rate": 100.0,
+    "status": "PASS"
+  }
+}
